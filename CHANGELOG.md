@@ -1,8 +1,32 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/opening-hours-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.2.0-alpha - 2026-12-01
+
+### Added
+
+- A property typed `OpeningHours` maps to `phil_opening_hours`, so that its `#[ORM\Column]` names no type: the bundle
+  adds its class to the shared typed field mapper `phil.doctrine.typed_field_mapper`, chained after the application's,
+  once the type is registered. A column that names its `type` keeps it.
+
+### Changed
+
+- The development requirements ask for the latest minor of each dependency (`doctrine/orm` 3.8, `doctrine/dbal` 4.6,
+  `doctrine/doctrine-bundle` 3.4, `twig/twig` 3.31).
+- The development requirements take `twig/twig` 3.31.1 or later, which fixes the advisories of its sandbox published on
+  2026-11-24.
+
+### Fixed
+
+- The day labels of `OpeningHoursType` only have their first letter made a capital: `Segunda-feira` in Portuguese
+  rather than `Segunda-Feira`. Those labels and the `heading` of `opening_hours_week` take their capital by the rules
+  of the language, through `symfony/string`, now required: the dotted `İ` of Turkish, the `IJ` of Dutch. `ext-mbstring`
+  is no longer required.
 
 ## 0.1.0-alpha - 2026-11-11
 
