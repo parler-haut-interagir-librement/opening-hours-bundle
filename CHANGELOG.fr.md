@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=8f0352e9fce995b9d4c4c71ffaf0f1f3e274ebc600a34b908dea4ba4b6c67aa2 -->
+<!-- phil-dev source-sha256=4d40298ea806b5a87c93687e4f9c1557afb45e1240bcf62a70a406f3d21cb141 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,14 @@ Tous les changements notables de `phil/opening-hours-bundle` sont consignés dan
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.2.1-alpha - 2026-12-16
 
-La prochaine version est la 0.2.0-alpha.
+### Sécurité
+
+- Exige `symfony/form` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les versions
+  antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/form` `CVE-2026-151734` et `CVE-2026-149616`.
+
+## 0.2.0-alpha - 2026-12-01
 
 ### Ajouté
 
